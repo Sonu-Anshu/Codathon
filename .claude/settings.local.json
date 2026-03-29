@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -c \"import streamlit, langchain, langgraph, anthropic, plotly, pandas; print\\(''All imports OK''\\)\")",
+      "Bash(python -c \"from graph import agent_graph; print\\(''LangGraph compiled OK''\\)\")",
+      "Bash(python -c \":*)",
+      "Bash(python -c \"from langchain_google_genai import ChatGoogleGenerativeAI; from graph import agent_graph; print\\(''All OK — ready to run''\\)\")",
+      "Bash(python -c \"from graph import agent_graph; print\\(''Graph compiled OK — ready to run''\\)\")",
+      "Bash(python -c \"import app; print\\(''''app.py syntax OK''''\\)\")"
+    ]
+  }
+}
